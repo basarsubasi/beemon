@@ -1,3 +1,5 @@
+
+
 # beemon
 
 Beemon is a lightweight, real-time Linux process monitoring tool powered by eBPF.
@@ -52,7 +54,7 @@ All configuration is via environment variables:
 | `BEEMON_WEBUI_PORT` | `5055` | HTTP listen port |
 | `BEEMON_LOG_LEVEL` | `warn` | Tracing log filter (e.g., `info`, `debug`, `beemon=debug`) |
 | `BEEMON_EVENT_LIMIT` | `5000` | Max events per batch |
-| `BEEMON_RATES_POLL_MILLIS` | `2000` | BPF map poll interval for rate computation |
+| `BEEMON_RATES_POLL_MILLIS` | `2000` | BPF map poll interval for rate computation (minimum `10`) |
 | `BEEMON_SCANNER_PERIOD_SECS` | `1` | `/proc` scan interval in seconds |
 
 Example:
